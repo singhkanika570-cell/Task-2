@@ -1,4 +1,17 @@
-Fraud Detection in Online Transactions
+VAUTECH IT SOLUTIONS Task-2
+
+Intern: Kanika singh
+
+Intern ID: VT26DS008
+
+Domain: Data Science
+
+Company: VAUTECH IT SOLUTIONS
+
+Mentor: Vishal Rajbhar
+
+Task: Fraud Detection in Online Transactions
+
 * Overview
 
 This project focuses on understanding and exploring an online transaction dataset for fraud detection. Early identification of fraudulent transactions helps reduce financial losses and improve customer trust.
